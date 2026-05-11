@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "365f5922dff2c0b1",
+        "id": "764461b5358e4691",
         "type": "tabs",
         "children": [
           {
-            "id": "bd8f4587ff67f758",
+            "id": "a9cad93fd01c7873",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
-              "state": {
-                "aFile": ".obsidian/app.json",
-                "bFile": ".obsidian/app.json",
-                "aRef": ""
-              },
-              "icon": "diff",
-              "title": "Diff: app.json  (Working Tree)"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -53,7 +49,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "\"/domains/whitelist \"",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -78,7 +74,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "6e6969f1f9b4a000",
@@ -171,13 +167,23 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
+          },
+          {
+            "id": "196facee3f23d441",
+            "type": "leaf",
+            "state": {
+              "type": "mermaid-toolbar-view",
+              "state": {},
+              "icon": "trident-custom",
+              "title": "Mermaid Toolbar"
+            }
           }
         ],
         "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 404.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -189,24 +195,38 @@
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "random-note:Open random note": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "mermaid-tools:Open Mermaid Toolbar": false,
+      "terminal:Open terminal": false,
+      "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "c7910a202538bab9",
+  "active": "a9cad93fd01c7873",
   "lastOpenFiles": [
-    "99-coaching/docs/tpca-proposed-structure.md",
-    "99-coaching/docs/tpca-technical-doc-gaps.md",
-    "99-coaching/CLAUDE.md",
-    "99-coaching/README.md",
+    "99-ct/docs/tpca-technical-doc-gaps.md",
+    "99-ct/docs/tpca-proposed-structure.md",
+    "99-ct/docs/tpca-doc-health-plan.md",
+    "99-ct/docs/tier1-doc-delegation-sketch.md",
+    "99-ct/README.md",
+    "99-ct/CLAUDE.md",
+    "drs-refactor/architecture-sequence.md",
+    "Untitled.base",
+    "Excalidraw/Drawing 2026-05-11 10.21.10.excalidraw.md",
+    "drs-refactor/architecure.excalidraw.md",
+    "drs-refactor/architecture-sequence.md.tmp.8.1778489160242",
+    "drs-refactor/architecture-sequence.md.tmp.8.1778489156081",
+    "drs-refactor/architecture-sequence.md.tmp.8.1778488886453",
+    "drs-refactor/architecture-sequence.md.tmp.8.1778488642640",
+    "drs-refactor/architecture-sequence.md.tmp.8.1778488540699",
+    "drs-refactor/architecture-refactoritng.md",
+    "Excalidraw",
+    "another-folder/test.md",
+    "drs-refactor",
+    "2026-05-11.md",
+    "another-folder",
     "99-coaching/coaching-workspace-README.md",
-    "99-coaching/docs/tpca-doc-health-plan.md",
-    "99-coaching/docs/tier1-doc-delegation-sketch.md",
-    "99-coaching/docs",
-    "99-coaching",
+    "99-ct/docs",
     "99-coahing/CLAUDE.md",
-    "99-coahing/docs",
-    "99-coahing",
-    "docs",
     "CLAUDE.md"
   ]
 }
